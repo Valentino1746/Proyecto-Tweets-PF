@@ -1,0 +1,2 @@
+Promedio positivos: 93.64967357910906
+Conteo por sentimiento: {Irrelevant=12990, Neutral=18318, Negative=22542, Positive=20832}
